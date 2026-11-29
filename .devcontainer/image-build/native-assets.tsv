@@ -1,0 +1,11 @@
+# architecture	local filename	publication/last-modified (UTC)	sha256	publisher URL
+amd64	mise	2026-11-24T11:00:43Z	42a3ff51c24b4315d679a07bbc598e299dda12fea0dfc0d6f90a543495834831	https://github.com/jdx/mise/releases/download/v2026.11.14/mise-v2026.11.14-linux-x64.tar.gz
+amd64	uv	2026-11-24T21:15:44Z	bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c	https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-unknown-linux-gnu.tar.gz
+amd64	python	2026-11-11T01:51:17Z	ad23d1b73fac26440b0306ae06911031344c49a90ec19716c8362e7fa40cae43	https://github.com/astral-sh/python-build-standalone/releases/download/20261110/cpython-3.15.2%2B20261110-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz
+amd64	sfw	2026-11-01T14:28:39Z	1f24d2628aeb3995f1f2651509e37641c7c41d07749ac68594ecb5bb2dd44d8a	https://github.com/SocketDev/sfw-free/releases/download/v1.16.0/sfw-free-linux-x86_64
+amd64	node	2026-11-11T00:21:15Z	5c063e46bab0fbc1c17cc445d7ff129cbdcd0471be6ed83b6ab864f8143bc864	https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.xz
+arm64	mise	2026-11-24T11:00:43Z	6afd537b39e2b1fe6594d4448318293d7e8c85469cbb51a6a01b28a6f26fbaf5	https://github.com/jdx/mise/releases/download/v2026.11.14/mise-v2026.11.14-linux-arm64.tar.gz
+arm64	uv	2026-11-24T21:15:44Z	14590f644805a6234ffe071154340669e38137f38e60aa9629690119704107d2	https://github.com/astral-sh/uv/releases/download/0.13.10/uv-aarch64-unknown-linux-gnu.tar.gz
+arm64	python	2026-11-11T01:51:17Z	d1367a6c3cd86a9e35712072841f1376859f3b47a2a54e224421a0f9fd169047	https://github.com/astral-sh/python-build-standalone/releases/download/20261110/cpython-3.15.2%2B20261110-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz
+arm64	sfw	2026-11-01T14:28:39Z	474cdb684e42d33d4b697dedd7d90c159d71380be0e53c496f0e7097c3617a6c	https://github.com/SocketDev/sfw-free/releases/download/v1.16.0/sfw-free-linux-arm64
+arm64	node	2026-11-11T00:20:46Z	89e1853138db51e8b82d3e98ba9c0d3f2956a28e5e55ea1b7e12d25aae92d5dd	https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-arm64.tar.xz

@@ -19,12 +19,12 @@ cat <<'BANNER'
 ========================================
   Dev Container Ready
 ========================================
-  Base:    Ubuntu 24.04
+  Base:    Ubuntu Resolute (26.04)
   User:    vscode
   Shell:   zsh (autosuggestions, syntax-highlighting)
 ----------------------------------------
-  Runtime Manager: mise (Python 3.14.6, Node 24.18.0 LTS)
-  Package Managers: uv (7-day cooldown), npm 11.18.0 (7-day cooldown)
+  Runtime Manager: mise (Python and Node; exact versions in .devcontainer/toolchain.env)
+  Package Managers: uv (7-day cooldown), npm (7-day cooldown)
   Python Tools:  ruff, black, mypy, pytest
   Node Tools:    typescript, tsx, prettier, eslint
   DB Clients:    sqlite3, mysql-client, postgresql-client
@@ -32,5 +32,5 @@ cat <<'BANNER'
 ========================================
 
 Note: project dependencies are NOT installed automatically.
-Review the lockfile, then run `uv sync` / `npm install` yourself.
+Review the lockfile and scripts before any manual install; apply your supply-chain gates.
 BANNER
